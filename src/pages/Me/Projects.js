@@ -5,22 +5,22 @@ const PROJECTS = [
   {
     title: "DiskPilot",
     description:
-      "Free, open-source disk space analyzer. Scans your entire drive in seconds, shows interactive treemap visualizations, and lets you delete large files instantly. Built with Electron for Mac, Windows & Linux.",
-    tags: ["Electron", "React", "Node.js", "Cross-Platform"],
+      "Free, open-source disk space analyzer for macOS, Windows and Linux. Calculates exact disk usage with hardlink deduplication and visualizes it in an interactive treemap and a virtualized tree view that handles millions of files.",
+    tags: ["Electron", "JavaScript", "Node.js", "Cross-Platform"],
     liveUrl: "https://mhkasif.github.io/DiskPilot/",
     githubUrl: "https://github.com/mhkasif/DiskPilot",
     features: [
-      "Interactive Treemap Visualization",
-      "Lightning-Fast Scanning",
-      "Multi-Selection & Bulk Delete",
-      "Dark & Light Mode",
+      "Interactive Treemap & Virtualized Tree View",
+      "Hardlink-Aware Exact Disk Usage",
+      "Duplicate, Cache & Stale-File Cleanup",
+      "Auto-Updating Installers",
     ],
   },
   {
     title: "Tajeer Plus",
     description:
       "Cloud-based SaaS platform that automates car rental operations in Saudi Arabia. Provides fleet management, electronic contracts, and instant integration with government services (Absher, Tamm, Nafath, ZATCA) for full compliance.",
-    tags: ["React", "Next.js", "SaaS", "Cloud Platform"],
+    tags: ["Next.js", "React", "Supabase", "SaaS"],
     liveUrl: "https://tajeer-plus-web.vercel.app/",
     features: [
       "Instant Government Integration",

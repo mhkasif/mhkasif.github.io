@@ -11,14 +11,14 @@ const ICONS = {
   redux: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg",
   threejs: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/threejs/threejs-original-wordmark.svg",
   mongodb: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg",
-  docker: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg",
+  python: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
   electron: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg",
   firebase: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg",
-  graphql: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg",
+  csharp: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg",
   tailwind: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
   git: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg",
-  sass: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg",
-  expressjs: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg",
+  supabase: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg",
+  dotnet: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg",
 };
 
 const SkillIcon = ({ iconRef, src, name, onMouseEnter, onMouseLeave, size = 60 }) => (
@@ -43,14 +43,14 @@ const SkillsOrbs = ({ onMouseEnter, onMouseLeave, refs }) => {
   const reduxRef = useRef();
   const threejsRef = useRef();
   const mongodbRef = useRef();
-  const dockerRef = useRef();
+  const pythonRef = useRef();
   const electronRef = useRef();
   const firebaseRef = useRef();
-  const graphqlRef = useRef();
+  const csharpRef = useRef();
   const tailwindRef = useRef();
   const gitRef = useRef();
-  const sassRef = useRef();
-  const expressjsRef = useRef();
+  const supabaseRef = useRef();
+  const dotnetRef = useRef();
 
   return (
     <div className="skills-section" data-depth="1">
@@ -106,9 +106,9 @@ const SkillsOrbs = ({ onMouseEnter, onMouseLeave, refs }) => {
             <g className="m1Orb orb4">
               <SkillIcon iconRef={typescriptRef} src={ICONS.typescript} name="TypeScript" onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />
             </g>
-            {/* Docker */}
+            {/* Python */}
             <g className="m1Orb orb5">
-              <SkillIcon iconRef={dockerRef} src={ICONS.docker} name="Docker" onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />
+              <SkillIcon iconRef={pythonRef} src={ICONS.python} name="Python" onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />
             </g>
             {/* MongoDB */}
             <g className="m1Orb orb5b">
@@ -147,9 +147,9 @@ const SkillsOrbs = ({ onMouseEnter, onMouseLeave, refs }) => {
             <g className="m1Orb orb3">
               <SkillIcon iconRef={nextjsRef} src={ICONS.nextjs} name="Next.js" onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />
             </g>
-            {/* Express.js */}
+            {/* .NET / WPF */}
             <g className="m1Orb orb6">
-              <SkillIcon iconRef={expressjsRef} src={ICONS.expressjs} name="Express.js" onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />
+              <SkillIcon iconRef={dotnetRef} src={ICONS.dotnet} name=".NET / WPF" onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />
             </g>
             {/* Three.js */}
             <g className="m1Orb orb6b">
@@ -184,9 +184,9 @@ const SkillsOrbs = ({ onMouseEnter, onMouseLeave, refs }) => {
             <g className="m1Orb orb7">
               <SkillIcon iconRef={firebaseRef} src={ICONS.firebase} name="Firebase" onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />
             </g>
-            {/* Sass */}
+            {/* Supabase */}
             <g className="m1Orb orb7b">
-              <SkillIcon iconRef={sassRef} src={ICONS.sass} name="Sass" onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />
+              <SkillIcon iconRef={supabaseRef} src={ICONS.supabase} name="Supabase" onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />
             </g>
           </g>
 
@@ -232,9 +232,9 @@ const SkillsOrbs = ({ onMouseEnter, onMouseLeave, refs }) => {
             <g className="m1Orb orb8">
               <SkillIcon iconRef={electronRef} src={ICONS.electron} name="Electron" onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />
             </g>
-            {/* GraphQL */}
+            {/* C# */}
             <g className="m1Orb orb8b">
-              <SkillIcon iconRef={graphqlRef} src={ICONS.graphql} name="GraphQL" onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />
+              <SkillIcon iconRef={csharpRef} src={ICONS.csharp} name="C#" onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />
             </g>
             {/* Tailwind CSS */}
             <g className="m1Orb orb8c">

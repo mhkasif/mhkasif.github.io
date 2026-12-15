@@ -9,24 +9,24 @@ const ExperienceTimeline = forwardRef((_props, pathRef) => {
         <path className="line05 line" d="M 10 1200  800 1200"></path>
 
         <text className="svg-text text01" x="30" y="190">
-          2019
+          2020
         </text>
         <text className="exp-par exp-par-1 medium-heading" x="450" y="190">
-          MERN developer at Slectus
+          MERN Stack Developer at Slectus
         </text>
 
         <text className="svg-text text04" x="30" y="690">
           2021
         </text>
         <text className="exp-par exp-par-2 medium-heading" x="450" y="690">
-          Software Engineer at Mavaan LLC
+          Senior Software Engineer at Maavan
         </text>
 
         <text className="svg-text text06" x="30" y="1190">
           2025
         </text>
         <text className="exp-par exp-par-3 medium-heading" x="450" y="1190">
-          Software Engineer at Nybl
+          Software Engineer at NYBL
         </text>
 
         <path

@@ -97,8 +97,9 @@ const Me = () => {
                 <div className="my-name extra-large-heading">I'm MHK Asif</div>
               </div>
               <p className="big-paragraph intro-text">
-                I'm a Full Stack developer from Pakistan and available for
-                full-time roles
+                I'm a Full-Stack Software Engineer based in Berlin, studying for
+                an M.Sc. in Data Science and open to software engineering and
+                data roles
               </p>
             </div>
           </div>
@@ -106,21 +107,21 @@ const Me = () => {
           {/* About Section */}
           <div className="container-center" data-depth="10">
             <div className="about-me big-heading">
-              I build products people love — from web apps to desktop tools to
-              blockchain systems.
+              I build products people love — from web and mobile apps to
+              enterprise desktop tools and data dashboards.
             </div>
             <div className="summary-container" data-depth="10">
               <div className="summary-title medium-paragraph">Who I am</div>
               <div className="summary medium-paragraph">
-                Full Stack Engineer with 7+ years of experience building
-                production-grade applications since 2018. I architect scalable
-                web platforms, craft cross-platform desktop apps, and ship
-                products end-to-end — from concept to deployment. Obsessed with
-                clean code, pixel-perfect UI, and performance that users can
-                feel. I've built everything from MERN stack platforms and React
-                Native mobile apps to Electron desktop tools and blockchain
-                systems. I don't just write code — I solve problems, ship fast,
-                and grow ideas into reality.
+                Full-stack software engineer with 6+ years of experience
+                building web, mobile and enterprise desktop applications with
+                React.js, Python and C#/.NET (WPF). I've delivered data-driven
+                features and dashboards for a demand-forecasting platform,
+                built the desktop app for an AI-based power-grid inspection
+                platform, integrated Python backend services, improved frontend
+                performance by up to 75% and cut production bugs by about 70%.
+                I'm currently studying for an M.Sc. in Data Science at Arden
+                University Berlin.
               </div>
             </div>
           </div>
