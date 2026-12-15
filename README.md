@@ -1,68 +1,33 @@
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# MHK Asif — Portfolio
 
-## Available Scripts
+Single-page 3D portfolio. Vite + React, three.js via React Three Fiber, GSAP (ScrollTrigger) and Lenis for smooth scrolling.
 
-In the project directory, you can run:
+## Scripts
 
-### `yarn start`
+```bash
+npm install
+npm start        # dev server on http://localhost:3000
+npm run build    # production build into /build
+npm run preview  # serve the production build locally
+npm run deploy   # build + publish /build to GitHub Pages
+```
 
-Runs the app in the development mode.<br />
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## How it is put together
 
-The page will reload if you make edits.<br />
-You will also see any lint errors in the console.
+- `src/lib/stage.js` — shared state between the DOM and the 3D scene. GSAP tweens these numbers, the scene reads them every frame. Also holds where the character stands in each section (`getStations`).
+- `src/lib/useIntro.js` — the opening sequence: the character pulls the hero in from the left, jumps into the right 30% of the hero, waves, then scrolling unlocks.
+- `src/lib/useScrollScenes.js` — scroll-driven effects and the character moving between sections.
+- `src/three/` — the fixed WebGL layer: character, rope, floating wireframe shapes.
+- `src/components/` — the page sections.
+- `src/data/content.js` — all text: about facts, projects, experience, skills, open-source contributions, links.
+- `src/lib/useGitHub.js` — live repo and star counts from the public GitHub API, with fallback numbers in `content.js`.
 
-### `yarn test`
+## Swapping the 3D character
 
-Launches the test runner in the interactive watch mode.<br />
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+The current character is a placeholder ("RobotExpressive" by Tomás Laulhé, CC0, from the three.js examples).
 
-### `yarn build`
+1. Put the new `.glb` in `public/models/`.
+2. Edit `src/three/characterConfig.js`: point `url` at the file and map the clip names (`idle`, `walk`, `run`, `jump`, `wave`, `yes`, `dance`, `thumbsUp`) to the animation names inside the new file. A clip that is missing is simply skipped.
+3. If the model does not face the camera by default, adjust `facing`. Adjust `bubble` to move the "Hi!" bubble relative to the head.
 
-Builds the app for production to the `build` folder.<br />
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.<br />
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `yarn eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (Webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/code-splitting
-
-### Analyzing the Bundle Size
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size
-
-### Making a Progressive Web App
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app
-
-### Advanced Configuration
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/advanced-configuration
-
-### Deployment
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/deployment
-
-### `yarn build` fails to minify
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+The model is scaled automatically, so its original size does not matter.
